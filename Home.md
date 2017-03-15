@@ -5,11 +5,12 @@
                                                                                                     **Harish Kolla**
                                                                                                    **Student ID:44**
 
-	This is an application developed using Ionic framework which has Registration and Login functionalities. It has ionic plugins like firebase plugin for login and registration OAuth plugin for facebook login, Bar code scanner plugin which scan s a particular product and gives the product id and Speech Recognition plugin which converts text- to-speech and speech-to-text.
+	
+This is an application developed using Ionic framework which has Registration and Login functionalities. It has ionic plugins like firebase plugin for login and registration OAuth plugin for facebook login, Bar code scanner plugin which scan s a particular product and gives the product id and Speech Recognition plugin which converts text- to-speech and speech-to-text.
 
-**Wireframes**
+**Wireframes:**
 
-**Desktop**
+**Desktop:**
 
 **Login page:**
 
@@ -33,7 +34,7 @@
 
 ![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/wireframes/scanner%20wireframe%20output_desktop.PNG)
 
-**Mobile**
+**Mobile:**
 
 **Login Page:**
 
@@ -57,16 +58,18 @@
 
 ![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/wireframes/scanner%20wireframe%20output.PNG)
 
-**WebApplication pages**
+**WebApplication pages:**
+
 **Desktop**
 
-**Login page:**   This is the Login page of the Web Application. This page contains two text fields to enter Username and Password. If you enter valid credentials and then click “Login” button it will direct to the Home page. It uses firebase ionic plugin to validate the credentials. If you click on Register Link it will direct to the Registration page.
+**Login page:**   
+
+This is the Login page of the Web Application. This page contains two text fields to enter Username and Password. If you enter valid credentials and then click “Login” button it will direct to the Home page. It uses firebase ionic plugin to validate the credentials. If you click on Register Link it will direct to the Registration page.
 
 ![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/login%20page.PNG)
 
 **Login Failure Page:**
-
-	If you enter Invalid credentials and try to login It will direct to the Login Page and Display a message stating that the credentials are invalid. The failure can be due to wrong password or due to incorrect email format etc.
+If you enter Invalid credentials and try to login It will direct to the Login Page and Display a message stating that the credentials are invalid. The failure can be due to wrong password or due to incorrect email format etc.
 
 ![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/login%20page%20error.PNG)
 
@@ -96,12 +99,15 @@ This page scans the product and displays its particular product id. To scan the 
 
 ![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/scanner.PNG)
 
-**Mobile**
+**Mobile:**
+
 
 **Login Page:**
+
 ![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/login%20page%20mobile.PNG)
 
 ![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/login%20error%20mobile.PNG)
+
 
 **Registration page:**
 
@@ -114,6 +120,8 @@ This page scans the product and displays its particular product id. To scan the 
 **Speech Recognition:**
 
 ![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/speech%20fun%20mobile.PNG)
+
+**Speech Recognition Output:**
 
 ![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/speech%20fun%20mobile%201.PNG)
 
