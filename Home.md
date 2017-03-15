@@ -166,7 +166,7 @@ This page scans the product and displays its particular product id. To scan the 
 
 **Y-Slow Statistics:**
 
-![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/YSlowStatistics.png)
+![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/Y%20slow%20Statistics.PNG)
 
 
 
