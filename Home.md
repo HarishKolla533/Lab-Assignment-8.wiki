@@ -114,6 +114,14 @@ This page scans the product and displays its particular product id. To scan the 
 
 ![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/login%20error%20mobile.PNG)
 
+**Login with Facebook:**
+
+![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/facebooklogin%20mobile.PNG)
+
+![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/FacebookData%20mobile%20.png)
+
+![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/facebook%20login%20mobile.PNG)
+
 
 **Registration page:**
 
