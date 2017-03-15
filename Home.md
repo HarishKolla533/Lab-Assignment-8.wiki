@@ -80,7 +80,11 @@ If you enter Invalid credentials and try to login It will direct to the Login Pa
 
 If you are logging in for the first time if you click on register link in the Login Page it will get directed to the Registration Page. You have all your basic details and then click “Register”. If you want to cancel the Registration then click on “Cancel” lick which will direct to the Login Page. This uses firebase plugin to register the email id. If already the email is registered it will show the error message.
 
-![](https://github.com/HarishKolla533/lab-7/blob/master/Documentation/screenshots/Registration%20page.PNG)
+![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/Registartion%20page%20mobile.PNG)
+
+**Registration Failure page:**
+
+![](https://github.com/HarishKolla533/Lab-Assignment-8/blob/master/Documentation/Screenshots/Registartion%20failure%20mobile.PNG)
 
 **Home page:**
 
